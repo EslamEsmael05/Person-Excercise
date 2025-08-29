@@ -111,8 +111,8 @@ class Person{
     Person(short ID,string FirstName, string LastName, string Email,string Phone)
         {
             _ID = ID;
-            setFirstName(FirstName);
-            setLastName(LastName);
+            _FirstName = FirstName;
+            _LastName = LastName;
             getFullName();
             setEmail(Email);
             setPhone(Phone);
